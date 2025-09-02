@@ -1,0 +1,13 @@
+{
+"build": {
+"preview": {
+"android": { "buildType": "apk" },
+"ios": { "simulator": true }
+},
+"release": {
+"android": { "gradleCommand": ":app:bundleRelease" },
+"ios": { "enterpriseProvisioning": "universal" }
+}
+},
+"cli": { "version": ">= 10.0.0" }
+}
